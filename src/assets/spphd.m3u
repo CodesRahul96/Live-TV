@@ -1,3 +1,51 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ts484" tvg-name="TRAVEL XP (4K)" tvg-logo="https://image2url.com/r2/default/images/1773158510786-84ede9b1-df9a-401c-8a70-45fe8dc2f947.jpg" group-title="Lifestyle",TRAVEL XP 4K
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/Colors_Kannada_Cinema.jpg/revision/latest?cb=20240315145833" group-title="Kannada",Colors Kannada HD
+https://yupptvcatchupire.yuppcdn.net/preview/colorskannadahd/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fe/Colors_marathi_cine.jpg/revision/latest?cb=20200310071725" group-title="Marathi",Colors Marathi HD
+https://yupptvcatchupire.yuppcdn.net/preview/colorsmarathihd/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Zee_Kannada_HD_%282025%29.svg/revision/latest/scale-to-width-down/400?cb=20250609051036" group-title="Kannada",Zee Kannada HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeekannadahd/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/13/Jibon_Mane_Zee_Bangla.jpg/revision/latest?cb=20240319072044" group-title="Bengali",Zee Bangla HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/Zee_Marathi_2017_Logo_with_Background.jpg/revision/latest/scale-to-width-down/400?cb=20210511062205" group-title="Marathi",Zee Marathi HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeemarathi/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/10/Zee_Tamil_2015.jpg/revision/latest?cb=20240315125912" group-title="Tamil",Zee Tamil HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeetamil/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0d/Zee_Telugu_10_Years.jpg/revision/latest/scale-to-width-down/400?cb=20190707102914" group-title="Telugu",Zee Telugu HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeetelugu/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/Vijay_TV_Old_LOGO.png/revision/latest/scale-to-width-down/400?cb=20170625165455" group-title="Tamil",Star Vijay HD
+https://yupptvcatchupire.yuppcdn.net/preview/starvijay/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9e/Star_Maa_network-0.jpg/revision/latest/scale-to-width-down/400?cb=20180212165146" group-title="Telugu",Star Maa Movies HD
+https://yupptvcatchupire.yuppcdn.net/preview/maamovies/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/STAR_PLUS_1_APRIL_2001_TO_14_JUNE_2010/revision/latest/scale-to-width-down/400?cb=20260805131004" group-title="Entertainment",Star Plus UK HD
+https://yupptvcatchupire.yuppcdn.net/preview/starplusuk/2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Star_Pravah_2023.png/500px-Star_Pravah_2023.png" group-title="Marathi",Star Pravah
+https://yupptvcatchupire.yuppcdn.net/preview/starpravah/1800.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3c/Star_Jalsha_HD.png/revision/latest/scale-to-width-down/250?cb=20180908084350" group-title="Bengali",Star Jalsha HD
+https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Asianet_Movies_HD.png/revision/latest/scale-to-width-down/400?cb=20211017153130" group-title="Malayalam",Asianet Movies
+https://yupptvcatchupire.yuppcdn.net/preview/asianetmovies/1800.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Asianet_News_New_logo.jpg" group-title="Malayalam",Asianet News
+https://yupptvcatchupire.yuppcdn.net/preview/asianetnews/1800.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/74/Flowers_Onam.jpg/revision/latest?cb=20180711042559" group-title="Malayalam",Flowers TV
+https://yupptvcatchupire.yuppcdn.net/preview/flowers/1800.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/Reporter_TV_2023.jpg" group-title="Malayalam",Reporter TV
+https://yupptvcatchupire.yuppcdn.net/preview/reportertv/1800.m3u8
